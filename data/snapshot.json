@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:42:26.145Z",
+  "generatedAt": "2026-11-29T01:48:49.924Z",
   "price": {
     "front": 3.490999937057495,
     "next": 3.1040000915527344,
@@ -21,22 +21,22 @@
   },
   "weather": {
     "demand_1_7D": {
-      "pctVs5y": -37,
-      "rangePos": -0.11,
+      "pctVs5y": -40.9,
+      "rangePos": -0.15,
       "aboveMax": false,
       "belowMin": true
     },
     "demand_8_16D": {
-      "pctVs5y": -35.7,
-      "rangePos": -0.09,
+      "pctVs5y": -30.8,
+      "rangePos": -0.02,
       "aboveMax": false,
       "belowMin": true
     },
     "trend": {
-      "nowDemand": "134.4",
-      "change24h": "-21.6",
+      "nowDemand": "136.4",
+      "change24h": "-13.2",
       "range7d": "123.3 – 156.5",
-      "vs5yNormal": "-76.3 · lowest in 5y"
+      "vs5yNormal": "-74.3 · lowest in 5y"
     }
   },
   "fairValue": {
@@ -67,26 +67,26 @@
       }
     },
     "plus14D": {
-      "fair": "$2.842",
-      "band": "$2.342 – $4.742",
+      "fair": "$2.839",
+      "band": "$2.339 – $4.739",
       "front": {
-        "spread": "Spread +$0.649",
+        "spread": "Spread +$0.652",
         "status": "SLIGHTLY OVER"
       },
       "next": {
-        "spread": "Spread +$0.262",
+        "spread": "Spread +$0.265",
         "status": "FAIR"
       }
     },
     "plus21D": {
-      "fair": "$2.661",
-      "band": "$2.161 – $4.561",
+      "fair": "$2.669",
+      "band": "$2.169 – $4.569",
       "front": {
-        "spread": "Spread +$0.830",
+        "spread": "Spread +$0.822",
         "status": "SLIGHTLY OVER"
       },
       "next": {
-        "spread": "Spread +$0.443",
+        "spread": "Spread +$0.435",
         "status": "FAIR"
       }
     }
@@ -254,6 +254,13 @@
   "pageErrors": [],
   "diagnostics": {
     "network": {
+      "cdn.jsdelivr.net": {
+        "ok": 1,
+        "err": 0,
+        "statuses": {
+          "200": 1
+        }
+      },
       "cdnjs.cloudflare.com": {
         "ok": 2,
         "err": 0,
@@ -262,13 +269,6 @@
         }
       },
       "fonts.googleapis.com": {
-        "ok": 1,
-        "err": 0,
-        "statuses": {
-          "200": 1
-        }
-      },
-      "cdn.jsdelivr.net": {
         "ok": 1,
         "err": 0,
         "statuses": {
@@ -284,24 +284,10 @@
       },
       "r.jina.ai": {
         "ok": 23,
-        "err": 3,
+        "err": 1,
         "statuses": {
           "200": 23,
-          "429": 3
-        }
-      },
-      "archive-api.open-meteo.com": {
-        "ok": 30,
-        "err": 0,
-        "statuses": {
-          "200": 30
-        }
-      },
-      "api.open-meteo.com": {
-        "ok": 5,
-        "err": 0,
-        "statuses": {
-          "200": 5
+          "429": 1
         }
       },
       "publicreporting.cftc.gov": {
@@ -318,17 +304,29 @@
           "200": 5
         }
       },
+      "archive-api.open-meteo.com": {
+        "ok": 30,
+        "err": 0,
+        "statuses": {
+          "200": 30
+        }
+      },
+      "api.open-meteo.com": {
+        "ok": 5,
+        "err": 0,
+        "statuses": {
+          "200": 5
+        }
+      },
       "proxy.cors.sh": {
         "ok": 0,
         "err": 1,
         "statuses": {}
       },
       "api.allorigins.win": {
-        "ok": 1,
-        "err": 0,
-        "statuses": {
-          "200": 1
-        }
+        "ok": 0,
+        "err": 1,
+        "statuses": {}
       }
     },
     "failedRequests": [
@@ -336,13 +334,18 @@
         "host": "proxy.cors.sh",
         "url": "https://proxy.cors.sh/https://www.bing.com/news/search?q=natural+gas+price+OR+henry+hub&format=RSS",
         "error": "net::ERR_NAME_NOT_RESOLVED"
+      },
+      {
+        "host": "api.allorigins.win",
+        "url": "https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.bing.com%2Fnews%2Fsearch%3Fq%3Dnatural%2Bgas%2Bprice%2BOR%2Bhenry%2Bhub%26format%3DRSS",
+        "error": "net::ERR_FAILED"
       }
     ],
     "console": [
       "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
       "[error] Failed to load resource: the server responded with a status of 429 ()",
-      "[error] Failed to load resource: the server responded with a status of 429 ()",
-      "[error] Failed to load resource: the server responded with a status of 429 ()"
+      "[error] Access to fetch at 'https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.bing.com%2Fnews%2Fsearch%3Fq%3Dnatural%2Bgas%2Bprice%2BOR%2Bhenry%2Bhub%26format%3DRSS' from origin 'http://localhost:8080' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requ",
+      "[error] Failed to load resource: net::ERR_FAILED"
     ]
   }
 }
