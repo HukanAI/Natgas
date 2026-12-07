@@ -1,93 +1,93 @@
 {
-  "generatedAt": "2026-12-07T03:58:06.854Z",
+  "generatedAt": "2026-12-07T14:41:31.950Z",
   "price": {
-    "front": null,
-    "next": null,
-    "frontPrevClose": null,
-    "nextPrevClose": null,
-    "frontIsLive": false
+    "front": 3.4700000286102295,
+    "next": 3.046999931335449,
+    "frontPrevClose": 3.4700000286102295,
+    "nextPrevClose": 3.046999931335449,
+    "frontIsLive": true
   },
   "seasonality": {
     "season": "Heating",
-    "vsMedian": null,
-    "vsMedianDetail": "vs typical year",
-    "probHigher_1_2_3_4w": null,
-    "probHigherDetail": "historical base rate",
-    "typicalMove4w": null,
-    "strongestWeakestMonth": null,
-    "strongestWeakestDetail": "median monthly move",
-    "reliability": null,
-    "reliabilityDetail": "this week's spread"
+    "vsMedian": "-11.1 pp",
+    "vsMedianDetail": "below typical year (+1.8% YTD vs +12.9% median)",
+    "probHigher_1_2_3_4w": "44% / 44% / 25% / 38%",
+    "probHigherDetail": "price up in 1 / 2 / 3 / 4 wks · 16y history",
+    "typicalMove4w": "-5.8%",
+    "strongestWeakestMonth": "Sep / Jan",
+    "strongestWeakestDetail": "strongest +3.1% · weakest -6.5%",
+    "reliability": "Low",
+    "reliabilityDetail": "10–90% spread 78 pp this week"
   },
   "weather": {
     "demand_1_7D": {
-      "pctVs5y": -21.4,
-      "rangePos": 0.13,
+      "pctVs5y": -17.6,
+      "rangePos": 0.2,
       "aboveMax": false,
       "belowMin": false
     },
     "demand_8_16D": {
-      "pctVs5y": -9.6,
-      "rangePos": 0.24,
+      "pctVs5y": -22,
+      "rangePos": 0.04,
       "aboveMax": false,
       "belowMin": false
     },
     "trend": {
-      "nowDemand": "179.8",
-      "change24h": "+15.4",
+      "nowDemand": "179.1",
+      "change24h": "+8.3",
       "range7d": "129.5 – 182.5",
-      "vs5yNormal": "-32.4 · lowest in 5y"
+      "vs5yNormal": "-35.4 · lowest in 5y"
     }
   },
   "fairValue": {
-    "frontPrice": null,
-    "nextPrice": null,
+    "frontPrice": "$3.470",
+    "nextPrice": "$3.047",
     "now": {
       "fair": "$3.022",
       "band": "$2.522 – $4.922",
       "front": {
-        "spread": "Spread —",
-        "status": null
+        "spread": "Spread +$0.448",
+        "status": "FAIR"
       },
       "next": {
-        "spread": "Spread —",
-        "status": null
+        "spread": "Spread +$0.024",
+        "status": "FAIR"
       }
     },
     "plus7D": {
       "fair": "$2.898",
       "band": "$2.398 – $4.798",
       "front": {
-        "spread": "Spread —",
-        "status": null
+        "spread": "Spread +$0.572",
+        "status": "FAIR"
       },
       "next": {
-        "spread": "Spread —",
-        "status": null
+        "spread": "Spread +$0.149",
+        "status": "FAIR"
       }
     },
     "plus14D": {
-      "fair": "$2.753",
-      "band": "$2.253 – $4.653",
+      "fair": "$2.759",
+      "band": "$2.259 – $4.659",
       "front": {
-        "spread": "Spread —",
-        "status": null
+        "spread": "Spread +$0.711",
+        "status": "SLIGHTLY OVER"
       },
       "next": {
-        "spread": "Spread —",
-        "status": null
+        "spread": "Spread +$0.288",
+        "status": "FAIR"
       }
     },
     "plus21D": {
-      "fair": "$2.631",
-      "band": "$2.131 – $4.531",
+      "fair": "$2.618",
+      "band": "$2.118 – $4.518",
       "front": {
-        "spread": "Spread —",
-        "status": null
+        "spread": "Spread +$0.852",
+        "status": "SLIGHTLY OVER"
       },
       "next": {
-        "spread": "Spread —",
-        "status": null
+        "spread": "Spread +$0.429",
+        "status": "FAIR"
       }
     }
   },
@@ -109,18 +109,152 @@
     "forecast": "Forecast: +14 Bcf",
     "surprise": "Surprise: -38 Bcf Bullish"
   },
-  "technicals": {},
-  "futuresCurve": null,
+  "technicals": {
+    "5m": {
+      "close": 3.47,
+      "trend": "bearish",
+      "rsi14": 36.1,
+      "macdHist": "negative",
+      "emaCross": "50<200",
+      "bollinger": "inside band"
+    },
+    "15m": {
+      "close": 3.47,
+      "trend": "bearish",
+      "rsi14": 37.4,
+      "macdHist": "negative",
+      "emaCross": "50<200",
+      "bollinger": "below lower"
+    },
+    "1h": {
+      "close": 3.471,
+      "trend": "bearish",
+      "rsi14": 32.3,
+      "macdHist": "negative",
+      "emaCross": "50<200",
+      "bollinger": "inside band"
+    },
+    "4h": {
+      "close": 3.471,
+      "trend": "bearish",
+      "rsi14": 41.2,
+      "macdHist": "negative",
+      "emaCross": "50<200",
+      "bollinger": "inside band"
+    },
+    "1d": {
+      "close": 3.47,
+      "trend": "bearish",
+      "rsi14": 45.1,
+      "macdHist": "negative",
+      "emaCross": "50<200",
+      "bollinger": "inside band"
+    },
+    "1w": {
+      "close": 3.471,
+      "trend": "bearish",
+      "rsi14": 38.5,
+      "macdHist": "positive",
+      "emaCross": "50<200",
+      "bollinger": "inside band"
+    }
+  },
+  "futuresCurve": [
+    {
+      "label": "Jan 2027",
+      "price": 3.47,
+      "spreadVsFront": null,
+      "isFront": true,
+      "isNext": false
+    },
+    {
+      "label": "Feb 2027",
+      "price": 3.047,
+      "spreadVsFront": -0.423,
+      "isFront": false,
+      "isNext": true
+    },
+    {
+      "label": "Mar 2027",
+      "price": 2.363,
+      "spreadVsFront": -1.107,
+      "isFront": false,
+      "isNext": false
+    },
+    {
+      "label": "Apr 2027",
+      "price": 2.326,
+      "spreadVsFront": -1.144,
+      "isFront": false,
+      "isNext": false
+    },
+    {
+      "label": "May 2027",
+      "price": 2.395,
+      "spreadVsFront": -1.075,
+      "isFront": false,
+      "isNext": false
+    },
+    {
+      "label": "Jun 2027",
+      "price": 2.57,
+      "spreadVsFront": -0.9,
+      "isFront": false,
+      "isNext": false
+    },
+    {
+      "label": "Jul 2027",
+      "price": 2.815,
+      "spreadVsFront": -0.655,
+      "isFront": false,
+      "isNext": false
+    },
+    {
+      "label": "Aug 2027",
+      "price": 2.901,
+      "spreadVsFront": -0.569,
+      "isFront": false,
+      "isNext": false
+    },
+    {
+      "label": "Sep 2027",
+      "price": 2.89,
+      "spreadVsFront": -0.58,
+      "isFront": false,
+      "isNext": false
+    },
+    {
+      "label": "Oct 2027",
+      "price": 2.964,
+      "spreadVsFront": -0.506,
+      "isFront": false,
+      "isNext": false
+    },
+    {
+      "label": "Nov 2027",
+      "price": 3.235,
+      "spreadVsFront": -0.235,
+      "isFront": false,
+      "isNext": false
+    },
+    {
+      "label": "Dec 2027",
+      "price": 3.875,
+      "spreadVsFront": 0.405,
+      "isFront": false,
+      "isNext": false
+    }
+  ],
   "dataCounts": {
-    "ngf": 0,
+    "ngf": 885,
     "storage": 883,
     "cot": 520,
-    "taTimeframes": 0
+    "taTimeframes": 6
   },
   "pageErrors": [],
   "diagnostics": {
     "network": {
-      "fonts.googleapis.com": {
+      "cdn.jsdelivr.net": {
         "ok": 1,
         "err": 0,
         "statuses": {
@@ -134,7 +268,7 @@
           "200": 2
         }
       },
-      "cdn.jsdelivr.net": {
+      "fonts.googleapis.com": {
         "ok": 1,
         "err": 0,
         "statuses": {
@@ -149,22 +283,11 @@
         }
       },
       "r.jina.ai": {
-        "ok": 0,
-        "err": 19,
+        "ok": 23,
+        "err": 1,
         "statuses": {
-          "401": 19
-        }
-      },
-      "proxy.cors.sh": {
-        "ok": 0,
-        "err": 19,
-        "statuses": {}
-      },
-      "publicreporting.cftc.gov": {
-        "ok": 1,
-        "err": 0,
-        "statuses": {
-          "200": 1
+          "200": 23,
+          "429": 1
         }
       },
       "archive-api.open-meteo.com": {
@@ -174,13 +297,6 @@
           "200": 30
         }
       },
-      "api.eia.gov": {
-        "ok": 5,
-        "err": 0,
-        "statuses": {
-          "200": 5
-        }
-      },
       "api.open-meteo.com": {
         "ok": 5,
         "err": 0,
@@ -188,179 +304,47 @@
           "200": 5
         }
       },
+      "api.eia.gov": {
+        "ok": 5,
+        "err": 0,
+        "statuses": {
+          "200": 5
+        }
+      },
+      "publicreporting.cftc.gov": {
+        "ok": 1,
+        "err": 0,
+        "statuses": {
+          "200": 1
+        }
+      },
+      "proxy.cors.sh": {
+        "ok": 0,
+        "err": 1,
+        "statuses": {}
+      },
       "api.allorigins.win": {
         "ok": 0,
-        "err": 6,
+        "err": 1,
         "statuses": {}
       }
     },
     "failedRequests": [
       {
         "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGG27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGH27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGF27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGK27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGM27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGN27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGQ27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGU27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGV27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGX27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGZ27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGF27.NYM?interval=5m&range=15d&_t=1796615850841&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGF27.NYM?interval=1d&range=5y&_t=1796615850841&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://oilprice.com/rss/main",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
         "url": "https://proxy.cors.sh/https://www.bing.com/news/search?q=natural+gas+price+OR+henry+hub&format=RSS",
         "error": "net::ERR_NAME_NOT_RESOLVED"
       },
       {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGF27.NYM?interval=1d&range=10d&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://www.eia.gov/rss/todayinenergy.xml",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGG27.NYM?interval=1d&range=10d&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://query1.finance.yahoo.com/v8/finance/chart/NGJ27.NYM?interval=1d&range=1mo&events=history&lang=en-US&region=US",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
         "host": "api.allorigins.win",
-        "url": "https://api.allorigins.win/raw?url=https%3A%2F%2Fquery1.finance.yahoo.com%2Fv8%2Ffinance%2Fchart%2FNGG27.NYM%3Finterval%3D1d%26range%3D1mo%26events%3Dhistory%26lang%3Den-US%26region%3DUS",
-        "error": "net::ERR_FAILED"
-      },
-      {
-        "host": "api.allorigins.win",
-        "url": "https://api.allorigins.win/raw?url=https%3A%2F%2Fquery1.finance.yahoo.com%2Fv8%2Ffinance%2Fchart%2FNGH27.NYM%3Finterval%3D1d%26range%3D1mo%26events%3Dhistory%26lang%3Den-US%26region%3DUS",
-        "error": "net::ERR_FAILED"
-      },
-      {
-        "host": "api.allorigins.win",
-        "url": "https://api.allorigins.win/raw?url=https%3A%2F%2Fquery1.finance.yahoo.com%2Fv8%2Ffinance%2Fchart%2FNGF27.NYM%3Finterval%3D1d%26range%3D1mo%26events%3Dhistory%26lang%3Den-US%26region%3DUS",
-        "error": "net::ERR_FAILED"
-      },
-      {
-        "host": "api.allorigins.win",
-        "url": "https://api.allorigins.win/raw?url=https%3A%2F%2Fquery1.finance.yahoo.com%2Fv8%2Ffinance%2Fchart%2FNGK27.NYM%3Finterval%3D1d%26range%3D1mo%26events%3Dhistory%26lang%3Den-US%26region%3DUS",
-        "error": "net::ERR_FAILED"
-      },
-      {
-        "host": "api.allorigins.win",
-        "url": "https://api.allorigins.win/get?url=https%3A%2F%2Fquery1.finance.yahoo.com%2Fv8%2Ffinance%2Fchart%2FNGG27.NYM%3Finterval%3D1d%26range%3D1mo%26events%3Dhistory%26lang%3Den-US%26region%3DUS",
-        "error": "net::ERR_FAILED"
-      },
-      {
-        "host": "api.allorigins.win",
-        "url": "https://api.allorigins.win/get?url=https%3A%2F%2Fquery1.finance.yahoo.com%2Fv8%2Ffinance%2Fchart%2FNGH27.NYM%3Finterval%3D1d%26range%3D1mo%26events%3Dhistory%26lang%3Den-US%26region%3DUS",
+        "url": "https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.bing.com%2Fnews%2Fsearch%3Fq%3Dnatural%2Bgas%2Bprice%2BOR%2Bhenry%2Bhub%26format%3DRSS",
         "error": "net::ERR_FAILED"
       }
     ],
     "console": [
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
       "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Failed to load resource: the server responded with a status of 401 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
-      "[error] Access to fetch at 'https://api.allorigins.win/raw?url=https%3A%2F%2Fquery1.finance.yahoo.com%2Fv8%2Ffinance%2Fchart%2FNGG27.NYM%3Finterval%3D1d%26range%3D1mo%26events%3Dhistory%26lang%3Den-US%26region%3DUS' from origin 'http://localhost:8080' has been blocked by CORS policy: No 'Access-Cont",
+      "[error] Failed to load resource: the server responded with a status of 429 ()",
+      "[error] Access to fetch at 'https://api.allorigins.win/raw?url=https%3A%2F%2Fwww.bing.com%2Fnews%2Fsearch%3Fq%3Dnatural%2Bgas%2Bprice%2BOR%2Bhenry%2Bhub%26format%3DRSS' from origin 'http://localhost:8080' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requ",
       "[error] Failed to load resource: net::ERR_FAILED"
     ]
   }
