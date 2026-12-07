@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-06T22:40:00Z",
-  "sourceSnapshotAt": "2026-12-06T22:34:55.055Z",
-  "frontPrice": 3.584,
-  "nextPrice": 3.132,
-  "marketState": "bearish-leaning – weak weather demand and a storage surplus, but crowded managed-money shorts limit downside follow-through",
-  "summary": "Jan NG at $3.58 is above the model fair value of $3.02 (band $2.52-$4.92), so it is rich against the midpoint but well inside the wide band. Weather is bearish: 1-7D demand is 22.6% below the 5y average and 8-16D is 8% below. Seasonality is soft, with price 7.7pp below the median year, only 25-44% odds of being higher over 1-4 weeks, and a typical 4-week move of -5.8%, though reliability is low. Storage is 103 Bcf above the 5y average, but the last report was a 38 Bcf bullish surprise. Managed money is at the 0th percentile of its 5y net range (-250k), so a short-covering squeeze is a real tail risk. The curve is steeply backwardated (Jan $3.58, Mar $2.41), which prices in a cold-weather premium that can fade quickly. The snapshot was taken at the weekend with price flat to the previous close, so there is no fresh intraday signal.",
+  "generatedAt": "2026-12-07T04:00:00Z",
+  "sourceSnapshotAt": "2026-12-07T03:58:06.854Z",
+  "frontPrice": null,
+  "nextPrice": null,
+  "marketState": "neutral-to-bearish lean: very weak weather demand and large storage surplus, but extreme short positioning limits downside; price data unavailable",
+  "summary": "Price feed, seasonality, technicals and futures curve are all missing from this snapshot (price fetches failed), so price vs fair value and price vs median cannot be assessed. Available data leans bearish fundamentally: 1-7D demand is -21% vs the 5y average (range position 0.13), 8-16D is -9.6%, and the weather trend is the lowest in 5y. Storage is +103 Bcf vs 5y, although the last report was a bullish -38 Bcf surprise. Managed money is at a 0th percentile 5y net short (-250k, ratio 0.4), which is a major squeeze risk against bearish weather. Fair value is about $3.02 now, drifting to $2.63 in 21 days with a wide $2.52-$4.92 band. Without a live price, no actionable levels can be set, so both trades are WAIT.",
   "longTerm": {
-    "stance": "SHORT",
+    "stance": "WAIT",
     "conviction": "low",
     "horizon": "3-12 weeks",
-    "entry": "$3.55-$3.75 (scale in on rallies)",
-    "stop": "$4.10",
-    "tp1": "$3.05",
-    "tp2": "$2.70",
-    "riskReward": "1:1.3 to TP1, 1:2.3 to TP2",
-    "sizing": "0.5R approx 0.5% risk (reduced for squeeze risk)",
-    "rationale": "Price is $0.56 above fair value, and the fair-value path declines to $2.66 by +21D. Weather demand is below the 5y average, storage is in surplus (+103 Bcf), and the seasonal tendency is weak. The extremely steep backwardation (Mar $2.41) implies the front premium is likely to compress.",
-    "invalidation": "A sustained close above $4.10, a sharp cold shift that sends 8-16D demand above the 5y average, or repeated large storage draws that erase the surplus.",
-    "trigger": ""
+    "entry": "n/a",
+    "stop": "n/a",
+    "tp1": "n/a",
+    "tp2": "n/a",
+    "riskReward": "n/a",
+    "sizing": "n/a",
+    "rationale": "Seasonality, price and curve data are missing, so the priority inputs cannot be judged. Bearish weather and storage surplus are offset by record-low managed-money positioning (0th percentile).",
+    "invalidation": "n/a",
+    "trigger": "Wait for a valid price feed. A long becomes attractive if front trades near or below the lower band edge (~$2.25-2.50) with COT still at an extreme. A short needs price near or above fair (~$3.0+) with weather still well below normal."
   },
   "shortTerm": {
     "stance": "WAIT",
@@ -29,21 +29,21 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "Near-term weather is bearish and price is above fair, but intraday technicals are mixed (1h MACD negative, 5m above the upper Bollinger band). The 1d and 1w trends are bearish while MACD is positive. The market is closed for the weekend and the record-short COT positioning raises squeeze risk, so there is no clean edge before the Monday open.",
+    "rationale": "Near-term weather is clearly bearish (1-7D demand -21% vs 5y), but there is no price, technicals or curve data to time an entry, and the crowded short raises squeeze risk.",
     "invalidation": "n/a",
-    "trigger": "Wait for the Monday open. Consider a short on a failed rally into $3.70-$3.80 with 1h/4h rejection, or on a daily close below about $3.40 with weather models staying warm. Stand aside if price breaks above $3.90."
+    "trigger": "Wait for live front price and technicals. Consider a short only on a bounce toward fair value (~$3.0) with weak momentum. Avoid shorting into the lower band (~$2.4) given the extreme short positioning."
   },
   "keyDrivers": [
-    "1-7D weather demand 22.6% below the 5y average (rangePos 0.12)",
-    "Price $0.56 above fair value $3.02, with the fair-value path falling to $2.66",
-    "Storage +103 Bcf vs 5y, though the last report was a bullish surprise (-38 Bcf)",
-    "Seasonality is weak: 25-44% odds of a higher price, typical 4-week move -5.8%",
-    "Steep backwardation (Jan-Mar -$1.18) signals a fading winter premium"
+    "Weather demand 1-7D -21.4% vs 5y; trend lowest in 5y (bearish)",
+    "Storage +103 Bcf vs 5y (bearish), but -38 Bcf surprise (bullish)",
+    "Managed money net -250,649, 0th percentile 5y (squeeze risk)",
+    "Fair value $3.02 now, declining to $2.63 by +21D",
+    "Seasonality, price, technicals and curve data missing"
   ],
   "risks": [
-    "Managed-money net short at the 0th percentile of its 5y range, so short-covering can spike price",
-    "A cold forecast shift or larger storage draws could quickly reverse the bearish weather read",
-    "Low seasonal reliability and a wide fair-value band (up to $4.92) mean high volatility"
+    "Short squeeze from record-low managed-money net positioning",
+    "Cold forecast shift in the 8-16D window would quickly lift demand",
+    "Data outage: no price feed, so levels cannot be validated"
   ],
   "disclaimer": "Informational only, not financial advice. Auto-generated hourly."
 }
