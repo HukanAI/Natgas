@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T15:25:00Z",
-  "sourceSnapshotAt": "2026-12-19T15:19:04.731Z",
-  "frontPrice": 3.571000099182129,
-  "nextPrice": 3.114000082015991,
-  "marketState": "bearish-leaning near term, but crowded short positioning caps downside conviction",
-  "summary": "Jan front at $3.57 trades about $0.69 above the $2.88 fair value, though it is still well inside the $2.38-$4.78 band. The 1-7D weather demand is 27.8% below the 5y norm and below the historical minimum. The 8-16D outlook is mildly supportive at +6%. Storage is +213 Bcf above the 5y average, and last week's -52 Bcf surprise was bullish. Seasonality is slightly weak (-5.9pp vs median) with low reliability. Managed money is at the 2nd percentile of 5y net positioning, which creates real short-squeeze risk. The curve is steeply backwardated (Mar at $2.32), so the front is rich against the rest of the strip.",
+  "generatedAt": "2026-12-19T19:30:00Z",
+  "sourceSnapshotAt": "2026-12-19T19:28:49.555Z",
+  "frontPrice": 3.571,
+  "nextPrice": 3.114,
+  "marketState": "bearish near term — weak weather demand and price above fair value, but crowded managed-money short limits downside follow-through",
+  "summary": "Jan front at $3.57 trades about $0.69 above the $2.88 fair value (and above the fair-value midpoint at +7/14/21D, which drifts down to $2.65), though it is still inside the band ($2.38-$4.78). Weather is the dominant bearish input: 1-7D demand is -27% vs 5y and below the 5y minimum, 8-16D is -16%, and current demand is the lowest in 5y. Seasonality is soft (YTD +4.8% vs +10.7% median, only 31%/38% odds of being higher in 1/2 weeks, low reliability). Offsetting this, COT managed-money net is at the 2nd percentile (-239k), the last storage print was a large bullish surprise (-55 vs -3 Bcf) even though storage is still +213 Bcf above 5y, and the curve is steeply backwardated (Jan to Mar -$1.25), so the front carries roll-down and squeeze risk both ways.",
   "longTerm": {
     "stance": "WAIT",
     "conviction": "low",
@@ -15,35 +15,35 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "Evidence conflicts. Price above fair value, a +213 Bcf storage surplus and a deeply backwardated curve point down. A 2nd-percentile managed-money short, a bullish storage surprise and 56% odds of a higher price at 3-4 weeks argue against shorting. Seasonality reliability is low, so there is no clean edge.",
-    "invalidation": "n/a",
-    "trigger": "Wait for either a rally into $4.20-$4.50 with weather still mild (short setup), or a flush to $2.70-$2.90 near fair value with COT still extremely short (long setup)."
+    "rationale": "Fair value and weather argue for lower prices, but the 2nd-percentile managed-money short and the storage surprise make a multi-week short prone to violent short-covering. Back months (Mar-May at about $2.30) already sit near or below fair value, so there is little edge in chasing them either way.",
+    "invalidation": "n/a while waiting; a sustained break above $4.00 would confirm a squeeze regime.",
+    "trigger": "Wait for either (a) a bounce to $3.90-$4.20 that fails, to short toward $2.70, or (b) front price at or below $2.65 with weather demand turning above 5y normal, to go long against the extreme COT short."
   },
   "shortTerm": {
     "stance": "SHORT",
-    "conviction": "low",
+    "conviction": "medium",
     "horizon": "1-10 days",
-    "entry": "$3.55-$3.70 (ref $3.60)",
-    "stop": "$3.92",
-    "tp1": "$3.25",
-    "tp2": "$2.95",
-    "riskReward": "1:2.0 (to TP2)",
-    "sizing": "0.5R approx 0.5% risk (reduced for squeeze risk)",
-    "rationale": "1-7D weather demand is far below normal and below its historical minimum. Price is about $0.7-0.9 above fair value across all horizons. The 1h, 1d and 1w technicals are bearish with 50<200 EMA crosses. Squeeze risk from the extreme managed-money short and the 4h RSI of 31 (oversold) argue for small size and a tight stop.",
-    "invalidation": "Daily close above $3.92, or forecasts that flip 8-16D demand sharply colder.",
+    "entry": "$3.57-$3.70",
+    "stop": "$3.98",
+    "tp1": "$3.20",
+    "tp2": "$2.90",
+    "riskReward": "1:1.1 to TP1, 1:2.0 to TP2 (from $3.64)",
+    "sizing": "1R approx 0.5-0.75% risk (reduced for squeeze risk)",
+    "rationale": "Record-low 7-day demand, a front price about $0.69 above fair value, and bearish technicals on 5m, 15m, 1h, 1d and 1w (50 EMA below 200 EMA) favor downside. The backwardated curve means the front tends to converge toward $3.11 and lower contracts, a headwind for longs.",
+    "invalidation": "Daily close above $3.98, a sharp upward revision in 8-16D weather demand, or another large bullish storage surprise.",
     "trigger": ""
   },
   "keyDrivers": [
-    "1-7D weather demand -27.8% vs 5y, below historical min",
-    "Front $0.69 above fair value ($2.88); curve backwardated, Mar $2.32",
-    "Storage +213 Bcf vs 5y, but -52 Bcf bullish surprise",
-    "Managed money net -238,685 (2nd percentile 5y): squeeze risk",
-    "Seasonality -5.9pp vs median, low reliability"
+    "1-7D weather demand -27% vs 5y, below the 5y minimum; 8-16D -16%",
+    "Front $3.57 vs fair $2.88, falling to $2.65 by +21D",
+    "Seasonality weak: -5.9 pp vs median, 31%/38% odds up at 1/2 weeks",
+    "Steep backwardation: Jan to Mar -$1.25 pushes the front down",
+    "Storage +213 Bcf vs 5y, partly offset by a -52 Bcf bullish surprise"
   ],
   "risks": [
-    "Short squeeze from record-level managed-money shorts",
-    "Colder 8-16D forecast revisions lifting heating demand",
-    "Expiry and roll dynamics in a steeply backwardated curve causing erratic front-month moves"
+    "Managed-money net at the 2nd percentile of 5y raises short-squeeze risk",
+    "Cold-weather forecast revisions or a large storage draw can spike the expiring Jan contract",
+    "Expiry and roll dynamics make the front contract erratic; the wide fair-value band ($2.38-$4.78) means a $3.57 price is not statistically stretched"
   ],
   "disclaimer": "Informational only, not financial advice. Auto-generated hourly."
 }
