@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T22:10:00Z",
-  "sourceSnapshotAt": "2026-12-20T22:04:26.994Z",
-  "frontPrice": 3.571,
-  "nextPrice": 3.114,
-  "marketState": "neutral-to-bearish bias, but crowded shorts cap downside conviction",
-  "summary": "Forward weather demand (1-7D, 8-16D) and the +7/+14/+21D fair-value bands are missing (Open-Meteo returned 429), so the short-term and forward views have reduced reliability. Available evidence is bearish: the front Jan contract at $3.571 sits $0.69 above the $2.88 fair value (band $2.38-$4.78, so still inside it), current demand is the lowest in 5 years (-36.3 vs normal), storage is +213 Bcf above the 5y average, and price is 5.9 pp below the median seasonal path with low seasonal reliability. Against that, managed money is at the 2nd percentile of its 5y net position (-238k), which sets up squeeze risk, and the curve is steeply backwardated (Jan $3.57 to Mar $2.32), which signals expiry-driven premium that is likely to decay. Mixed signals and missing data argue for patience.",
+  "generatedAt": "2026-12-21T02:00:00Z",
+  "sourceSnapshotAt": "2026-12-21T01:47:08.745Z",
+  "frontPrice": 3.513,
+  "nextPrice": 3.082,
+  "marketState": "bearish-leaning but stretched: weak weather demand vs extreme managed-money short positioning",
+  "summary": "Jan front at $3.51 sits $0.63 above model fair value ($2.88) but well inside the $2.38-$4.78 band, so the premium is modest. Weather is the dominant bearish factor: 1-7D demand is 27% below the 5y average (near the bottom of its range) and 8-16D is 23% below, with the trend at a 5y low. Seasonality is mildly unfavorable (year -7.6pp vs median, only 31-38% odds higher over 1-2 weeks, though reliability is low). Storage is +213 Bcf vs 5y, but the latest draw was a 52 Bcf bullish surprise. Managed money is at the 2nd percentile of net shorts, which creates large squeeze risk against any short. The curve is steeply backwardated (Jan 3.51 to Mar 2.29), so the front is rich and roll and expiry risk is high.",
   "longTerm": {
     "stance": "WAIT",
     "conviction": "low",
@@ -15,35 +15,35 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "Seasonality is weak (31%/38% odds of being higher in 1-2 weeks, 56% at 3-4 weeks, low reliability) and storage is in surplus, which is bearish. Extreme managed-money shorts (2nd percentile) and a heavily backwardated curve, with March at $2.32 versus Jan at $3.57, make a clean directional trade unattractive.",
-    "invalidation": "n/a while waiting; a sustained break above $4.78 (fair-value band top) would shift the bias bullish.",
-    "trigger": "Go SHORT on a rally toward $4.00-4.30 with weather demand still below normal, or consider LONG on a roll or sell-off into $2.40-2.60 (fair-value band floor) with storage surplus narrowing and COT still at an extreme."
+    "rationale": "Fundamentals (weather, fair value $2.64-2.88, +213 Bcf storage surplus) argue for lower prices, while the 2nd percentile COT short and the bullish storage surprise argue against chasing a short. Seasonality reliability is low, and the 3-4 week odds of 56% are not decisive.",
+    "invalidation": "n/a while waiting.",
+    "trigger": "Go SHORT on a squeeze rally into $3.90-4.20 that weather fails to support. Go LONG only if the front holds below about $2.60 near the fair-value lower band while forecasts turn colder (demand back above the 5y average) and storage surplus narrows."
   },
   "shortTerm": {
-    "stance": "WAIT",
+    "stance": "SHORT",
     "conviction": "low",
     "horizon": "1-10 days",
-    "entry": "n/a",
-    "stop": "n/a",
-    "tp1": "n/a",
-    "tp2": "n/a",
-    "riskReward": "n/a",
-    "sizing": "n/a",
-    "rationale": "Technicals are bearish on most timeframes (1d, 1w, 1h with 50<200 EMAs), but 4h RSI at 31 is oversold and the price is unchanged from its previous close. The 1-7D and 8-16D weather forecasts are missing, so there is no confirmed catalyst for a short entry.",
-    "invalidation": "n/a while waiting.",
-    "trigger": "Wait for updated 1-7D/8-16D weather data. A forecast showing demand below the 5y minimum and a failed bounce near $3.75-3.85 would support a SHORT toward $3.20. A hold above $3.80 on a colder forecast would favour a squeeze higher."
+    "entry": "3.62-3.75 (sell a bounce; avoid selling at 3.51 with 1h/4h RSI below 30)",
+    "stop": "4.00",
+    "tp1": "3.30",
+    "tp2": "2.95",
+    "riskReward": "1:1.5 to TP1, 1:2.5 to TP2 (from 3.70)",
+    "sizing": "0.5R approx 0.5% risk (reduced for squeeze risk)",
+    "rationale": "Demand is 27% below normal for the next 7 days and the front is $0.63-0.72 over fair value. Daily, 1h and 1w trends are bearish and the 50 EMA is below the 200 EMA. Oversold RSI (1h 29.7, 4h 27.6) argues for waiting for a bounce rather than selling the low.",
+    "invalidation": "Daily close above 4.00, a sharp forecast shift colder, or a large bullish storage print.",
+    "trigger": ""
   },
   "keyDrivers": [
-    "Front $3.571 is $0.69 above fair value $2.88 but inside the $2.38-$4.78 band",
-    "Weather demand is the lowest in 5y (-36.3 vs normal), though forward forecasts are unavailable",
-    "Storage is +213 Bcf vs 5y average (bearish)",
-    "Managed money net -238k is at the 2nd percentile of 5y (squeeze risk)",
-    "Curve is steeply backwardated: Jan $3.57, Feb $3.11, Mar $2.32"
+    "Weather demand 23-27% below 5y, trend at a 5y low",
+    "Front price $0.63 above fair value ($2.88), within band",
+    "Managed money net short at 2nd percentile, so squeeze risk",
+    "Storage +213 Bcf vs 5y, though the last draw beat forecast by 52 Bcf",
+    "Steep backwardation: Jan 3.51 vs Mar 2.29"
   ],
   "risks": [
-    "Short squeeze from record-low managed-money positioning on a cold forecast change",
-    "Missing forward weather and fair-value data (API rate limits) reduce confidence",
-    "Expiry and roll dynamics in the Jan contract can cause sharp gaps"
+    "Short squeeze from extreme COT positioning and oversold RSI",
+    "Cold forecast shift or a large storage draw in winter",
+    "Jan contract expiry and roll volatility on the steep curve"
   ],
   "disclaimer": "Informational only, not financial advice. Auto-generated hourly."
 }
