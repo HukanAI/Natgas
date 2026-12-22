@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T16:30:00Z",
-  "sourceSnapshotAt": "2026-12-22T16:26:23.609Z",
-  "frontPrice": 3.5820000171661377,
-  "nextPrice": 3.2009999752044678,
-  "marketState": "mildly bearish near term, with squeeze risk from extreme managed-money shorts",
-  "summary": "Jan front at $3.58 is about $0.70 above the $2.88 fair value but well inside the wide $2.38-$4.78 band, so it is only slightly rich. Weather is the dominant bearish driver: 1-7D demand is 26% below the 5y average (near the bottom of its range) and the demand trend is the lowest in 5 years. Seasonality is soft, with only a 31% chance of being higher in 1 week and YTD gains lagging the median by 5.6 pp, though reliability is low. Offsetting this, managed money is at the 2nd percentile of net positioning (-239k), storage posted a 52 Bcf bullish surprise, and the curve is steeply backwardated (Jan-Mar -$1.20), so rallies and roll or expiry volatility are likely. Net: a tactical fade is acceptable, but there is no clean edge for a multi-week trade.",
+  "generatedAt": "2026-12-22T21:50:00Z",
+  "sourceSnapshotAt": "2026-12-22T21:47:42.619Z",
+  "frontPrice": 3.546,
+  "nextPrice": 3.169,
+  "marketState": "bearish near-term: record-low weather demand and price above fair value, but crowded managed-money short limits downside",
+  "summary": "Jan futures at $3.546 trade $0.67 above the $2.88 fair value (band $2.38-$4.78, so still inside the band). Weather demand is very weak: 1-7D is -23% vs 5y and the trend reading is the lowest in 5y. Seasonality is soft, with the price 6.6 pp below the median year and only a 31% chance of being higher in 1 week (reliability low). The curve is steeply backwardated (Feb -0.38, Mar -1.19), which signals a front-month squeeze premium that is likely to fade. Offsetting this, managed money is at the 2nd percentile of its 5y net range, which makes short-covering a real risk, and the last EIA print was a 52 Bcf bullish surprise even though storage is still +213 Bcf vs 5y.",
   "longTerm": {
     "stance": "WAIT",
     "conviction": "low",
@@ -15,35 +15,35 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "Bearish weather, a +213 Bcf storage surplus and a price above fair value conflict with a record-extreme managed-money short (2nd percentile) and 56% odds of a higher 3-4 week close. The 3-12 week evidence is balanced and seasonal reliability is low.",
+    "rationale": "Fair value drifts lower from $2.88 to $2.67 over 21 days and storage has a +213 Bcf surplus, which favors the downside. The COT extreme (2nd percentile net short) and the 56% 3-4 week upside odds argue against shorting here. The signals conflict, so there is no clean edge.",
     "invalidation": "n/a",
-    "trigger": "Go LONG on a pullback toward $2.80-$3.00 (fair value) with 8-16D demand turning above normal, or SHORT on a failed rally into $4.20-$4.60 with storage surplus still above 150 Bcf."
+    "trigger": "Go SHORT on a rally into $3.90-4.20 with weather still below normal. Go LONG if the price falls to $2.60-2.80 (fair value) with the 8-16D weather outlook turning to normal or colder, or with a storage draw above expectations."
   },
   "shortTerm": {
     "stance": "SHORT",
     "conviction": "low",
     "horizon": "1-10 days",
-    "entry": "$3.60-$3.72 (scale in on strength)",
-    "stop": "$3.98",
-    "tp1": "$3.30",
-    "tp2": "$3.00",
-    "riskReward": "1:1.1 to TP1, 1:2.2 to TP2",
-    "sizing": "0.5R approx 0.5% risk (reduced for squeeze and expiry risk)",
-    "rationale": "1-7D demand is 26% below the 5y average, price is $0.70 above fair, and 1-week odds of a higher close are only 31%. The daily and weekly trends are bearish. The Feb contract is $0.38 below the front, which pulls the front toward the lower contract on roll.",
-    "invalidation": "Daily close above $3.98, or a 1-7D demand forecast revision back toward normal or colder.",
+    "entry": "$3.50-3.60",
+    "stop": "$3.85",
+    "tp1": "$3.20",
+    "tp2": "$2.90",
+    "riskReward": "1:1.3 to TP1, 1:2.3 to TP2",
+    "sizing": "0.5R approx 0.5% risk (reduced because of short-squeeze risk)",
+    "rationale": "Demand for 1-7D and 8-16D is -23% and -20% vs 5y, the price is $0.67-0.88 above fair value over the forecast horizons, and the 1h, 1d and 1w trends are bearish. The Jan contract's backwardation premium over Feb ($0.38) and Mar ($1.19) should compress as expiry approaches. A 1-week up-probability of 31% also supports the short.",
+    "invalidation": "A daily close above $3.85, a sharp upward revision to the weather forecast, or a further large bullish storage surprise.",
     "trigger": ""
   },
   "keyDrivers": [
-    "1-7D weather demand -26% vs 5y; demand trend lowest in 5y",
-    "Front $3.58 vs fair $2.88 (band $2.38-$4.78): slightly over",
-    "Seasonality weak: 31% chance higher in 1 week, YTD -5.6 pp vs median",
-    "Managed money net short at 2nd percentile of 5y (squeeze risk)",
-    "Storage +213 Bcf vs 5y, though the last report was a 52 Bcf bullish surprise"
+    "Weather demand -23% (1-7D) and -20% (8-16D) vs 5y, lowest in 5y",
+    "Front price $0.67 above fair value; fair value declining to $2.67 by +21D",
+    "Seasonality: 31% chance of a higher price in 1 week, 6.6 pp below the median year",
+    "Steep backwardation: Jan $3.55 vs Mar $2.36",
+    "Managed money net short at 2nd percentile (squeeze risk)"
   ],
   "risks": [
-    "Short squeeze or cold-forecast flip given extreme spec shorts and bullish storage surprise",
-    "Jan contract expiry and roll volatility in a steeply backwardated curve",
-    "Low seasonal reliability and a wide fair-value band make levels less precise"
+    "Short squeeze from the extreme managed-money short, plus Jan expiry volatility",
+    "A cold shift in weather models or a larger-than-expected storage draw",
+    "Low seasonal reliability and thin holiday liquidity causing gap moves"
   ],
   "disclaimer": "Informational only, not financial advice. Auto-generated hourly."
 }
