@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-23T21:50:00Z",
-  "sourceSnapshotAt": "2026-12-23T21:47:16.525Z",
-  "frontPrice": 3.559999942779541,
-  "nextPrice": 3.193000078201294,
-  "marketState": "bearish bias - weak weather demand and rich vs fair value, but record-short positioning limits downside",
-  "summary": "Front (Jan) at $3.56 is $0.71 above the $2.85 fair value and sits in the upper half of the $2.35-$4.75 band, with the fair value drifting lower to $2.65 by +21D. Weather is bearish: 1-7D demand is -11% and 8-16D is -15% vs the 5y average, and current demand is the lowest in 5y. Storage is +234 Bcf above the 5y average, although the last report was a bullish surprise (-43 Bcf vs forecast). The curve is steeply backwardated (Feb $3.19, Mar $2.38), so the Jan contract carries an expiry/roll premium. Seasonality is mixed: price is -6.2 pp below the median year, 4-week up-probability is 56%, and reliability is low. Managed money is at the 3rd percentile of its 5y net range, so short-covering spikes are a real risk.",
+  "generatedAt": "2026-12-24T02:30:00Z",
+  "sourceSnapshotAt": "2026-12-24T02:09:59.910Z",
+  "frontPrice": 3.5160000324249268,
+  "nextPrice": 3.1589999198913574,
+  "marketState": "Bearish-leaning: weather demand collapsing and price above fair value, but crowded managed-money shorts cap downside momentum",
+  "summary": "Front Jan at $3.52 sits $0.66 above model fair value ($2.85) and the 8-16D weather demand is 39% below the 5y norm (below the 5y minimum), the strongest bearish driver. Seasonality is mixed: price is well above the typical year (+11.9 pp) and the typical 4-week move is -3.5%, though 1-week odds are 63% higher and reliability is low. Storage is +234 Bcf vs 5y despite a bullish -43 Bcf surprise, and the curve is steeply backwardated (Mar $2.36), which signals a rich expiring front month. Managed money is at the 3rd percentile of net positioning, so a short squeeze can cause sharp rallies. Technicals are bearish on every timeframe from 15m up, with oversold lower-timeframe RSI.",
   "longTerm": {
     "stance": "SHORT",
-    "conviction": "low",
+    "conviction": "medium",
     "horizon": "3-12 weeks",
-    "entry": "$3.55-$3.75 (scale in on rallies; prefer Feb/Mar contracts)",
-    "stop": "$4.15",
+    "entry": "$3.55-$3.75 (scale in on rallies)",
+    "stop": "$4.10",
     "tp1": "$3.00",
     "tp2": "$2.55",
-    "riskReward": "1:1.4 to TP1, 1:2.5 to TP2 (from ~$3.60)",
-    "sizing": "1R approx 0.5% risk (reduced size due to extreme COT short and low seasonal reliability)",
-    "rationale": "Price is $0.7-0.9 above fair value on every horizon, the weather trend is the weakest in 5y, storage is in a large surplus, and the forward curve prices spring at $2.36-$2.42. Seasonality is not supportive of a short (3-4 week up-probability 56%), so conviction stays low.",
-    "invalidation": "Daily close above $4.15, or sustained cold that pushes 8-16D demand above the 5y average and leads to repeated storage draws well above forecast, which would erase the storage surplus.",
+    "riskReward": "1:1.5 to TP1, 1:2.7 to TP2 (from $3.65)",
+    "sizing": "1R approx 0.75% risk (reduced for crowded-short squeeze risk)",
+    "rationale": "Price is $0.66-$0.98 above fair value across the +0 to +21D horizons, and the fair value path declines as the weather outlook turns mild. 8-16D demand is below the 5y minimum, storage holds a +234 Bcf surplus, and the typical 4-week seasonal move is negative. The curve prices spring contracts near $2.35, which supports mean reversion lower.",
+    "invalidation": "A weekly close above $4.10, or a forecast shift to cold in the 8-16D outlook, or storage draws that cut the surplus below +150 Bcf.",
     "trigger": ""
   },
   "shortTerm": {
@@ -29,21 +29,21 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "Short-term signals conflict. Weather and fair value point down, while the 1-week up-probability is only 31% (bearish). Against that, the bullish storage surprise, the record-short COT and the Jan expiry/roll noise raise squeeze risk. Intraday technicals are mixed and the higher timeframes are bearish.",
+    "rationale": "Technicals are bearish on every timeframe from 15m up, but lower-timeframe RSI is oversold (5m 27, 15m 36). The bullish storage surprise, 63% 1-week seasonal odds, and an extreme managed-money short (3rd percentile) argue against chasing shorts. The expiring Jan contract also adds roll and expiry noise.",
     "invalidation": "n/a",
-    "trigger": "Wait for a rally to $3.80-$3.95 that stalls with a bearish daily reversal, then short with a stop above $4.15. Alternatively, wait for a daily close below $3.35 to short toward $3.00."
+    "trigger": "Wait for a bounce to $3.70-$3.85 that rejects (RSI over 60 on 1h, then turns down) to short, or a daily close below $3.40 with the Feb spread holding to short the breakdown."
   },
   "keyDrivers": [
-    "Weather demand -11% (1-7D) and -15% (8-16D) vs 5y, lowest in 5y",
-    "Front $0.71 above fair value ($2.85); fair value falling to $2.65 by +21D",
-    "Storage +234 Bcf vs 5y, partly offset by a bullish -43 Bcf surprise",
-    "Steep backwardation: Feb $3.19, Mar $2.38",
-    "Managed money net -211.6k (3rd percentile): squeeze risk"
+    "8-16D weather demand -39% vs 5y, below the 5y minimum",
+    "Front price $0.66 above fair value ($2.85) with the band midpoint falling to $2.54 by +21D",
+    "Storage +234 Bcf vs 5y despite a bullish -43 Bcf surprise",
+    "Steep backwardation: Mar $2.36 vs Jan $3.52 shows a rich front month",
+    "Managed money at 3rd percentile net short (-211k): squeeze risk"
   ],
   "risks": [
-    "Short squeeze from extreme managed-money net short positioning",
-    "Forecast shift to a cold pattern or a larger-than-expected storage draw",
-    "Jan contract expiry and roll distortions in the front price"
+    "Short squeeze from record-low speculative positioning and a cold forecast revision",
+    "Jan contract expiry and roll volatility around Dec 29",
+    "Wide fair-value band ($2.35-$4.75) means price is not statistically stretched"
   ],
   "disclaimer": "Informational only, not financial advice. Auto-generated hourly."
 }
