@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:46:40.010Z",
+  "generatedAt": "2026-12-25T16:59:25.958Z",
   "price": {
     "front": 3.125,
     "next": 2.3359999656677246,
@@ -21,22 +21,22 @@
   },
   "weather": {
     "demand_1_7D": {
-      "pctVs5y": 3.3,
-      "rangePos": 0.41,
+      "pctVs5y": 1.9,
+      "rangePos": 0.39,
       "aboveMax": false,
       "belowMin": false
     },
     "demand_8_16D": {
-      "pctVs5y": -32.2,
-      "rangePos": 0.1,
+      "pctVs5y": -25.8,
+      "rangePos": 0.19,
       "aboveMax": false,
       "belowMin": false
     },
     "trend": {
-      "nowDemand": "201.6",
-      "change24h": "+30.9",
+      "nowDemand": "181.7",
+      "change24h": "+4.6",
       "range7d": "163.6 – 201.6",
-      "vs5yNormal": "-20.2 · lowest in 5y"
+      "vs5yNormal": "-40.9 · lowest in 5y"
     }
   },
   "fairValue": {
@@ -55,38 +55,38 @@
       }
     },
     "plus7D": {
-      "fair": "$2.759",
-      "band": "$2.259 – $4.659",
+      "fair": "$2.758",
+      "band": "$2.258 – $4.658",
       "front": {
-        "spread": "Spread +$0.366",
+        "spread": "Spread +$0.367",
         "status": "FAIR"
       },
       "next": {
-        "spread": "Spread −$0.423",
+        "spread": "Spread −$0.422",
         "status": "SLIGHTLY UNDER"
       }
     },
     "plus14D": {
-      "fair": "$2.729",
-      "band": "$2.229 – $4.629",
+      "fair": "$2.720",
+      "band": "$2.220 – $4.620",
       "front": {
-        "spread": "Spread +$0.396",
+        "spread": "Spread +$0.405",
         "status": "FAIR"
       },
       "next": {
-        "spread": "Spread −$0.393",
+        "spread": "Spread −$0.384",
         "status": "SLIGHTLY UNDER"
       }
     },
     "plus21D": {
-      "fair": "$2.591",
-      "band": "$2.091 – $4.491",
+      "fair": "$2.613",
+      "band": "$2.113 – $4.513",
       "front": {
-        "spread": "Spread +$0.534",
+        "spread": "Spread +$0.512",
         "status": "FAIR"
       },
       "next": {
-        "spread": "Spread −$0.255",
+        "spread": "Spread −$0.277",
         "status": "SLIGHTLY UNDER"
       }
     }
@@ -283,11 +283,10 @@
         }
       },
       "r.jina.ai": {
-        "ok": 22,
-        "err": 2,
+        "ok": 23,
+        "err": 1,
         "statuses": {
-          "200": 22,
-          "403": 1,
+          "200": 23,
           "429": 1
         }
       },
@@ -296,13 +295,6 @@
         "err": 0,
         "statuses": {
           "200": 1
-        }
-      },
-      "api.eia.gov": {
-        "ok": 5,
-        "err": 0,
-        "statuses": {
-          "200": 5
         }
       },
       "archive-api.open-meteo.com": {
@@ -319,17 +311,17 @@
           "200": 5
         }
       },
-      "proxy.cors.sh": {
-        "ok": 0,
-        "err": 2,
-        "statuses": {}
-      },
-      "api.allorigins.win": {
-        "ok": 3,
+      "api.eia.gov": {
+        "ok": 5,
         "err": 0,
         "statuses": {
-          "200": 3
+          "200": 5
         }
+      },
+      "proxy.cors.sh": {
+        "ok": 0,
+        "err": 1,
+        "statuses": {}
       }
     },
     "failedRequests": [
@@ -337,16 +329,9 @@
         "host": "proxy.cors.sh",
         "url": "https://proxy.cors.sh/https://www.bing.com/news/search?q=natural+gas+price+OR+henry+hub&format=RSS",
         "error": "net::ERR_NAME_NOT_RESOLVED"
-      },
-      {
-        "host": "proxy.cors.sh",
-        "url": "https://proxy.cors.sh/https://oilprice.com/rss/main",
-        "error": "net::ERR_NAME_NOT_RESOLVED"
       }
     ],
     "console": [
-      "[error] Failed to load resource: the server responded with a status of 403 ()",
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
       "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
       "[error] Failed to load resource: the server responded with a status of 429 ()"
     ]
