@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:59:25.958Z",
+  "generatedAt": "2026-12-25T21:52:04.821Z",
   "price": {
     "front": 3.125,
     "next": 2.3359999656677246,
@@ -21,22 +21,22 @@
   },
   "weather": {
     "demand_1_7D": {
-      "pctVs5y": 1.9,
-      "rangePos": 0.39,
+      "pctVs5y": 0.6,
+      "rangePos": 0.38,
       "aboveMax": false,
       "belowMin": false
     },
     "demand_8_16D": {
-      "pctVs5y": -25.8,
-      "rangePos": 0.19,
+      "pctVs5y": -19.7,
+      "rangePos": 0.28,
       "aboveMax": false,
       "belowMin": false
     },
     "trend": {
-      "nowDemand": "181.7",
-      "change24h": "+4.6",
+      "nowDemand": "189.2",
+      "change24h": "+15.3",
       "range7d": "163.6 – 201.6",
-      "vs5yNormal": "-40.9 · lowest in 5y"
+      "vs5yNormal": "-33.5 · lowest in 5y"
     }
   },
   "fairValue": {
@@ -67,26 +67,26 @@
       }
     },
     "plus14D": {
-      "fair": "$2.720",
-      "band": "$2.220 – $4.620",
+      "fair": "$2.722",
+      "band": "$2.222 – $4.622",
       "front": {
-        "spread": "Spread +$0.405",
+        "spread": "Spread +$0.403",
         "status": "FAIR"
       },
       "next": {
-        "spread": "Spread −$0.384",
+        "spread": "Spread −$0.386",
         "status": "SLIGHTLY UNDER"
       }
     },
     "plus21D": {
-      "fair": "$2.613",
-      "band": "$2.113 – $4.513",
+      "fair": "$2.638",
+      "band": "$2.138 – $4.538",
       "front": {
-        "spread": "Spread +$0.512",
+        "spread": "Spread +$0.487",
         "status": "FAIR"
       },
       "next": {
-        "spread": "Spread −$0.277",
+        "spread": "Spread −$0.302",
         "status": "SLIGHTLY UNDER"
       }
     }
@@ -111,9 +111,9 @@
   },
   "technicals": {
     "5m": {
-      "close": 3.12,
+      "close": 3.121,
       "trend": "neutral",
-      "rsi14": 61.4,
+      "rsi14": 62.5,
       "macdHist": "positive",
       "emaCross": "50<200",
       "bollinger": "inside band"
@@ -284,10 +284,10 @@
       },
       "r.jina.ai": {
         "ok": 23,
-        "err": 1,
+        "err": 2,
         "statuses": {
           "200": 23,
-          "429": 1
+          "429": 2
         }
       },
       "publicreporting.cftc.gov": {
@@ -333,6 +333,7 @@
     ],
     "console": [
       "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+      "[error] Failed to load resource: the server responded with a status of 429 ()",
       "[error] Failed to load resource: the server responded with a status of 429 ()"
     ]
   }
