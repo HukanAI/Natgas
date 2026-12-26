@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:59:06.465Z",
+  "generatedAt": "2026-12-26T08:18:33.643Z",
   "price": {
     "front": 3.125,
     "next": 2.3359999656677246,
@@ -21,22 +21,22 @@
   },
   "weather": {
     "demand_1_7D": {
-      "pctVs5y": -2.8,
-      "rangePos": 0.37,
+      "pctVs5y": -3.8,
+      "rangePos": 0.35,
       "aboveMax": false,
       "belowMin": false
     },
     "demand_8_16D": {
-      "pctVs5y": -23.3,
-      "rangePos": 0.23,
+      "pctVs5y": -42.9,
+      "rangePos": -0.06,
       "aboveMax": false,
-      "belowMin": false
+      "belowMin": true
     },
     "trend": {
-      "nowDemand": "196.3",
-      "change24h": "+10.4",
+      "nowDemand": "190.1",
+      "change24h": "-11.5",
       "range7d": "163.6 – 201.6",
-      "vs5yNormal": "-26.3 · lowest in 5y"
+      "vs5yNormal": "-33.4 · lowest in 5y"
     }
   },
   "fairValue": {
@@ -67,26 +67,26 @@
       }
     },
     "plus14D": {
-      "fair": "$2.717",
-      "band": "$2.217 – $4.617",
+      "fair": "$2.713",
+      "band": "$2.213 – $4.613",
       "front": {
-        "spread": "Spread +$0.408",
+        "spread": "Spread +$0.412",
         "status": "FAIR"
       },
       "next": {
-        "spread": "Spread −$0.381",
+        "spread": "Spread −$0.377",
         "status": "SLIGHTLY UNDER"
       }
     },
     "plus21D": {
-      "fair": "$2.630",
-      "band": "$2.130 – $4.530",
+      "fair": "$2.511",
+      "band": "$2.011 – $4.411",
       "front": {
-        "spread": "Spread +$0.495",
+        "spread": "Spread +$0.614",
         "status": "FAIR"
       },
       "next": {
-        "spread": "Spread −$0.294",
+        "spread": "Spread −$0.175",
         "status": "SLIGHTLY UNDER"
       }
     }
@@ -254,13 +254,6 @@
   "pageErrors": [],
   "diagnostics": {
     "network": {
-      "fonts.googleapis.com": {
-        "ok": 1,
-        "err": 0,
-        "statuses": {
-          "200": 1
-        }
-      },
       "cdn.jsdelivr.net": {
         "ok": 1,
         "err": 0,
@@ -273,6 +266,13 @@
         "err": 0,
         "statuses": {
           "200": 2
+        }
+      },
+      "fonts.googleapis.com": {
+        "ok": 1,
+        "err": 0,
+        "statuses": {
+          "200": 1
         }
       },
       "fonts.gstatic.com": {
@@ -290,6 +290,13 @@
           "429": 1
         }
       },
+      "api.eia.gov": {
+        "ok": 5,
+        "err": 0,
+        "statuses": {
+          "200": 5
+        }
+      },
       "archive-api.open-meteo.com": {
         "ok": 30,
         "err": 0,
@@ -302,13 +309,6 @@
         "err": 0,
         "statuses": {
           "200": 1
-        }
-      },
-      "api.eia.gov": {
-        "ok": 5,
-        "err": 0,
-        "statuses": {
-          "200": 5
         }
       },
       "api.open-meteo.com": {
