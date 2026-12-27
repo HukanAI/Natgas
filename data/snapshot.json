@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:15:05.943Z",
+  "generatedAt": "2026-12-27T21:47:25.624Z",
   "price": {
     "front": 3.125999927520752,
     "next": 2.3399999141693115,
@@ -21,22 +21,22 @@
   },
   "weather": {
     "demand_1_7D": {
-      "pctVs5y": -6.6,
-      "rangePos": 0.35,
+      "pctVs5y": -4.3,
+      "rangePos": 0.39,
       "aboveMax": false,
       "belowMin": false
     },
     "demand_8_16D": {
-      "pctVs5y": -26.6,
-      "rangePos": 0.16,
+      "pctVs5y": -34.6,
+      "rangePos": 0.05,
       "aboveMax": false,
       "belowMin": false
     },
     "trend": {
-      "nowDemand": "184.0",
-      "change24h": "+22.1",
+      "nowDemand": "174.4",
+      "change24h": "+0.6",
       "range7d": "161.9 – 201.6",
-      "vs5yNormal": "-43.0 · lowest in 5y"
+      "vs5yNormal": "-52.6 · lowest in 5y"
     }
   },
   "fairValue": {
@@ -67,26 +67,26 @@
       }
     },
     "plus14D": {
-      "fair": "$2.716",
-      "band": "$2.216 – $4.616",
+      "fair": "$2.723",
+      "band": "$2.223 – $4.623",
       "front": {
-        "spread": "Spread +$0.410",
+        "spread": "Spread +$0.403",
         "status": "FAIR"
       },
       "next": {
-        "spread": "Spread −$0.376",
+        "spread": "Spread −$0.383",
         "status": "SLIGHTLY UNDER"
       }
     },
     "plus21D": {
-      "fair": "$2.618",
-      "band": "$2.118 – $4.518",
+      "fair": "$2.577",
+      "band": "$2.077 – $4.477",
       "front": {
-        "spread": "Spread +$0.508",
+        "spread": "Spread +$0.549",
         "status": "FAIR"
       },
       "next": {
-        "spread": "Spread −$0.278",
+        "spread": "Spread −$0.237",
         "status": "SLIGHTLY UNDER"
       }
     }
@@ -254,13 +254,6 @@
   "pageErrors": [],
   "diagnostics": {
     "network": {
-      "cdn.jsdelivr.net": {
-        "ok": 1,
-        "err": 0,
-        "statuses": {
-          "200": 1
-        }
-      },
       "cdnjs.cloudflare.com": {
         "ok": 2,
         "err": 0,
@@ -275,18 +268,18 @@
           "200": 1
         }
       },
+      "cdn.jsdelivr.net": {
+        "ok": 1,
+        "err": 0,
+        "statuses": {
+          "200": 1
+        }
+      },
       "fonts.gstatic.com": {
         "ok": 2,
         "err": 0,
         "statuses": {
           "200": 2
-        }
-      },
-      "archive-api.open-meteo.com": {
-        "ok": 30,
-        "err": 0,
-        "statuses": {
-          "200": 30
         }
       },
       "r.jina.ai": {
@@ -297,11 +290,11 @@
           "429": 3
         }
       },
-      "publicreporting.cftc.gov": {
-        "ok": 1,
+      "archive-api.open-meteo.com": {
+        "ok": 30,
         "err": 0,
         "statuses": {
-          "200": 1
+          "200": 30
         }
       },
       "api.eia.gov": {
@@ -309,6 +302,13 @@
         "err": 0,
         "statuses": {
           "200": 5
+        }
+      },
+      "publicreporting.cftc.gov": {
+        "ok": 1,
+        "err": 0,
+        "statuses": {
+          "200": 1
         }
       },
       "api.open-meteo.com": {
@@ -322,13 +322,6 @@
         "ok": 0,
         "err": 1,
         "statuses": {}
-      },
-      "api.allorigins.win": {
-        "ok": 1,
-        "err": 0,
-        "statuses": {
-          "200": 1
-        }
       }
     },
     "failedRequests": [
