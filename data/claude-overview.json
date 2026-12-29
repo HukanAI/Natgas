@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T03:40:00Z",
-  "sourceSnapshotAt": "2026-12-29T03:27:33.905Z",
-  "frontPrice": 2.749000072479248,
-  "nextPrice": 2.203000068664551,
-  "marketState": "bearish, but stretched: oversold with a record-crowded managed-money short",
-  "summary": "Feb NG at $2.75 trades near fair value ($2.85, band $2.35-$4.75), so there is no valuation edge on the front month. Weather is a clear bearish driver: 8-16D demand is -33% vs the 5y average (range position 0.02), and current demand is the lowest in 5y. Storage is +234 Bcf vs the 5y average, and price is 10.6 pp below the typical seasonal path. Against that, managed money net is at the 3rd percentile over 5y, RSI is 22-30 on the 4h/1d, price sits below the daily and weekly lower Bollinger bands, and the last storage report was a bullish surprise (-43 Bcf). Seasonality is weak (reliability Low). The curve is steeply backwardated (Mar $2.20 vs Feb $2.75). Bearish fundamentals against short-covering risk argue for patience.",
+  "generatedAt": "2026-12-29T12:00:00Z",
+  "sourceSnapshotAt": "2026-12-29T11:56:19.827Z",
+  "frontPrice": 2.751,
+  "nextPrice": 2.206,
+  "marketState": "bearish trend, but oversold with extreme managed-money shorts",
+  "summary": "Front Feb at $2.75 sits almost exactly on fair value ($2.85 now, band $2.35-$4.75), so there is no valuation edge. Fundamentals lean bearish: weather demand is 12% below the 5y average over 1-7D and 11% below over 8-16D, and the trend gauge is the lowest in 5y. Storage is +234 Bcf vs the 5y average, although the last report was a bullish -43 Bcf surprise. Seasonality is weak (price -10.6pp vs median, 31% odds of being higher in 4 weeks, January is the weakest month), but its reliability is low. Technicals are bearish on every timeframe and oversold (4h RSI 23, daily and weekly below the lower Bollinger band). Managed money is at the 3rd percentile of its 5y net range, which creates short-squeeze risk against a continued downtrend, so I see no clean edge in either direction.",
   "longTerm": {
     "stance": "WAIT",
     "conviction": "low",
@@ -15,9 +15,9 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "Weather and storage surplus are bearish, but the front is already near fair value and the market is extremely short (COT 3rd percentile) with deeply oversold technicals. Seasonality reliability is low and 4-week odds of a higher price are only 31%, with a typical move of -3.5%. The risk/reward for a new short is poor here.",
-    "invalidation": "n/a (no position)",
-    "trigger": "Go LONG on a weekly stabilisation above about $3.00 with the 8-16D weather forecast turning colder, or on a flush toward $2.35 (the lower fair-value band edge). Go SHORT on a failed bounce into about $3.00-3.20 with the weather still warm."
+    "rationale": "Bearish weather, a large storage surplus and weak January seasonality oppose a long. An extreme MM short (3rd percentile) and a price near the bottom of the fair-value band's lower range argue against chasing a short. The curve is steeply backwardated ($2.75 front vs $2.21 Mar), so roll and expiry risk is high.",
+    "invalidation": "n/a while waiting.",
+    "trigger": "Go LONG on a daily close above about $3.00 with weather demand turning above the 5y average, or on a flush toward $2.35 (fair-value band floor) that is followed by a reversal. Go SHORT only on a failed bounce at $3.00-3.10 with storage deviation still above +200 Bcf."
   },
   "shortTerm": {
     "stance": "WAIT",
@@ -29,21 +29,21 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "The trend is bearish on every timeframe, with the 50 EMA below the 200 EMA. RSI is 22-30 on 4h/1d, so chasing a short is risky. Seasonal odds for the next week are 63% higher, but the weather forecast is the most bearish in 5y. Price is at fair value (spread -$0.10), so neither side has an edge.",
-    "invalidation": "n/a (no position)",
-    "trigger": "Short a rejection of $2.90-2.95 on the 1h/4h chart with a falling RSI. Go long a bullish reversal (4h MACD histogram turns positive) from $2.55-2.65 with a bounce target of about $2.95."
+    "rationale": "Price is on fair value for now through +14D, so there is no spread edge. Every timeframe is bearish, but RSI is deeply oversold (4h 23, 1d 30) and daily and weekly closes are below the lower Bollinger band, so a short from here has poor risk:reward. A long would be trading against a bearish trend and weak weather.",
+    "invalidation": "n/a while waiting.",
+    "trigger": "Short a failed bounce into $2.95-3.05 with a bearish 1h or 4h rejection (stop above $3.15, targets $2.55 and $2.35). Go long only after a 1h or 4h close above $2.90 with the MACD histogram positive, or a dip to $2.35-2.45 that holds."
   },
   "keyDrivers": [
-    "8-16D weather demand -33% vs the 5y average; current demand is the lowest in 5y",
-    "Storage +234 Bcf vs the 5y average, though the last report was a -43 Bcf bullish surprise",
-    "Managed money net short at the 3rd percentile of 5y: short-squeeze potential",
-    "Price near fair value ($2.75 vs $2.85) with technicals oversold on 4h/1d/1w",
-    "Steep backwardation (Mar $2.20 vs Feb $2.75) signals a weak market after the front expires"
+    "Weather demand is below the 5y average, 12% below over 1-7D and 11% below over 8-16D, and the trend gauge is the lowest in 5y",
+    "Price is at fair value ($2.75 vs $2.85), with the next contract undervalued at $2.21 vs $2.75 fair",
+    "Storage is +234 Bcf vs the 5y average, but the latest report was a bullish surprise (-43 Bcf)",
+    "Managed money is at the 3rd percentile of its 5y net range, which sets up squeeze risk",
+    "Seasonality is weak: 31% odds of being higher in 4 weeks, with reliability rated low"
   ],
   "risks": [
-    "A sudden cold shift in the weather model runs could trigger a sharp short squeeze",
-    "A larger-than-expected storage draw or a production dip in January",
-    "Front-month expiry and roll dynamics in the steeply backwardated curve distort signals"
+    "A short squeeze or a cold-weather forecast shift can quickly reverse an oversold, heavily shorted market",
+    "Front-month expiry and the steep backwardation can distort price and roll costs",
+    "Low seasonal reliability and heavy weather-model volatility in winter"
   ],
   "disclaimer": "Informational only, not financial advice. Auto-generated hourly."
 }
