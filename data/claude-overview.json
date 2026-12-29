@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T20:35:00Z",
-  "sourceSnapshotAt": "2026-12-28T20:32:35.886Z",
-  "frontPrice": null,
-  "nextPrice": null,
-  "marketState": "neutral — price, seasonality, fair-value and technical data unavailable; only COT and a partial weather trend loaded",
-  "summary": "Priority data is missing: front/next prices, seasonality, fair-value bands, price vs median, storage, technicals and the futures curve are all null (Yahoo proxies failed and open-meteo returned 429). Only COT and a partial weather trend loaded. Managed money is net short 211,586 contracts (3rd percentile over 5y, long/short ratio 0.43), which is an extreme positioning that raises short-squeeze risk and argues against chasing shorts. Heating demand is 202.9, up 18.9 in 24h and 25.4 below the 5y normal, so it is a bearish-leaning weather read, but it is not enough alone. With no price or fair-value anchor, no levels can be set responsibly, so both trades are WAIT.",
+  "generatedAt": "2026-12-29T03:40:00Z",
+  "sourceSnapshotAt": "2026-12-29T03:27:33.905Z",
+  "frontPrice": 2.749000072479248,
+  "nextPrice": 2.203000068664551,
+  "marketState": "bearish, but stretched: oversold with a record-crowded managed-money short",
+  "summary": "Feb NG at $2.75 trades near fair value ($2.85, band $2.35-$4.75), so there is no valuation edge on the front month. Weather is a clear bearish driver: 8-16D demand is -33% vs the 5y average (range position 0.02), and current demand is the lowest in 5y. Storage is +234 Bcf vs the 5y average, and price is 10.6 pp below the typical seasonal path. Against that, managed money net is at the 3rd percentile over 5y, RSI is 22-30 on the 4h/1d, price sits below the daily and weekly lower Bollinger bands, and the last storage report was a bullish surprise (-43 Bcf). Seasonality is weak (reliability Low). The curve is steeply backwardated (Mar $2.20 vs Feb $2.75). Bearish fundamentals against short-covering risk argue for patience.",
   "longTerm": {
     "stance": "WAIT",
     "conviction": "low",
@@ -15,9 +15,9 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "Seasonality, fair value, storage and price vs median are all missing, so there is no basis for levels. The one usable signal is the extreme managed-money net short (3rd percentile), which is a contrarian-bullish setup, but it is unconfirmed by price or storage data.",
+    "rationale": "Weather and storage surplus are bearish, but the front is already near fair value and the market is extremely short (COT 3rd percentile) with deeply oversold technicals. Seasonality reliability is low and 4-week odds of a higher price are only 31%, with a typical move of -3.5%. The risk/reward for a new short is poor here.",
     "invalidation": "n/a (no position)",
-    "trigger": "Wait for price, fair-value band and storage data to load. Consider a LONG if the front trades at or below the fair-value band minimum while COT stays at an extreme net short and storage is not a large surplus to the 5y average."
+    "trigger": "Go LONG on a weekly stabilisation above about $3.00 with the 8-16D weather forecast turning colder, or on a flush toward $2.35 (the lower fair-value band edge). Go SHORT on a failed bounce into about $3.00-3.20 with the weather still warm."
   },
   "shortTerm": {
     "stance": "WAIT",
@@ -29,18 +29,21 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "There is no front price, technicals, curve or 1-7D/8-16D weather demand data. The partial weather trend (demand 25.4 below 5y normal but rising 18.9 in 24h) is not enough for a short-term trade.",
+    "rationale": "The trend is bearish on every timeframe, with the 50 EMA below the 200 EMA. RSI is 22-30 on 4h/1d, so chasing a short is risky. Seasonal odds for the next week are 63% higher, but the weather forecast is the most bearish in 5y. Price is at fair value (spread -$0.10), so neither side has an edge.",
     "invalidation": "n/a (no position)",
-    "trigger": "Wait for a live front price, technicals and 1-7D/8-16D demand data. Take a trade only if price sits at a fair-value band edge with weather demand confirming the direction."
+    "trigger": "Short a rejection of $2.90-2.95 on the 1h/4h chart with a falling RSI. Go long a bullish reversal (4h MACD histogram turns positive) from $2.55-2.65 with a bounce target of about $2.95."
   },
   "keyDrivers": [
-    "Managed-money net short 211,586 contracts, 3rd percentile over 5y (contrarian-bullish)",
-    "Heating demand 202.9, 25.4 below 5y normal but up 18.9 in 24h",
-    "Price, seasonality, fair-value, storage and technicals data all unavailable"
+    "8-16D weather demand -33% vs the 5y average; current demand is the lowest in 5y",
+    "Storage +234 Bcf vs the 5y average, though the last report was a -43 Bcf bullish surprise",
+    "Managed money net short at the 3rd percentile of 5y: short-squeeze potential",
+    "Price near fair value ($2.75 vs $2.85) with technicals oversold on 4h/1d/1w",
+    "Steep backwardation (Mar $2.20 vs Feb $2.75) signals a weak market after the front expires"
   ],
   "risks": [
-    "Data-feed outage (Yahoo proxy failures, open-meteo 429) leaves the read incomplete",
-    "Short-covering rally from extreme fund shorts, or a weather shift, could move price sharply in either direction"
+    "A sudden cold shift in the weather model runs could trigger a sharp short squeeze",
+    "A larger-than-expected storage draw or a production dip in January",
+    "Front-month expiry and roll dynamics in the steeply backwardated curve distort signals"
   ],
   "disclaimer": "Informational only, not financial advice. Auto-generated hourly."
 }
