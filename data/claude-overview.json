@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02T12:00:00Z",
-  "sourceSnapshotAt": "2027-01-02T11:54:23.401Z",
+  "generatedAt": "2027-01-02T17:50:00Z",
+  "sourceSnapshotAt": "2027-01-02T17:48:02.061Z",
   "frontPrice": 2.688999891281128,
   "nextPrice": 2.131999969482422,
-  "marketState": "neutral-to-bearish: record-weak weather demand and a storage surplus are offset by an oversold chart and a very crowded managed-money short",
-  "summary": "Seasonality data (vs median, base rates, reliability) is empty in this snapshot, so the top-priority input is missing and conviction is lowered. Weather is clearly bearish: 1-7D demand is -33.5% vs the 5y average, 8-16D is -38.4% and below the 5y minimum, and current demand is the lowest in 5y. Storage is 266 Bcf above the 5y average despite a bullish -41 Bcf surprise on the latest report. Front price of $2.689 is FAIR against a $2.31-$4.71 band (fair $2.81), and fair value drifts down to $2.45 by +21D. Counterweights are managed money at the 2nd percentile of net positioning (-227k), a daily RSI of 28 with a close below the lower Bollinger band, and steep backwardation (Mar at $2.13) that signals an expiring-contract premium. That mix argues for patience rather than a directional bet.",
+  "marketState": "bearish, but stretched: record-weak weather demand and a storage surplus against oversold technicals and a crowded short",
+  "summary": "Seasonality data is missing (vsMedian, base rates, typical move are all null), so the highest-priority input is unavailable. That lowers conviction and pushes both trades toward WAIT. Weather is clearly bearish: 1-7D demand is -36% vs the 5y average and 8-16D is -45% and below the 5y minimum. Current demand is the lowest in 5y. Storage is +266 Bcf vs the 5y average, though the last print was a bullish -41 Bcf surprise. Front ($2.689) sits inside the fair band ($2.31-$4.71) just under the $2.81 fair value, and fair value falls to $2.40 by +21D. Daily RSI is 28 and price is below the lower Bollinger band, and managed money is at the 2nd percentile of 5y net positioning, so a short-covering bounce is likely. The steep front-to-next backwardation (-$0.56 to Mar) means a roll-down risk for any long that is held through expiry.",
   "longTerm": {
     "stance": "WAIT",
     "conviction": "low",
@@ -15,9 +15,9 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "Seasonality data is missing, and weather and storage (+266 Bcf vs 5y) point down while the extreme COT short (2nd percentile) and the fair-value band floor near $2.31 limit the downside. The evidence conflicts, and the fair-value midpoint slips to $2.45 by +21D, so there is no clean edge.",
-    "invalidation": "n/a while waiting.",
-    "trigger": "Go LONG on a dip into $2.30-$2.45 (band floor) with the 8-16D weather outlook turning toward normal and storage surplus shrinking, or once seasonality data returns and confirms. Go SHORT only on a daily close below $2.30 with weather still bearish."
+    "rationale": "Seasonality is missing, and the other evidence conflicts. The weather trend and the +266 Bcf storage surplus are bearish. The COT at the 2nd percentile, the fair-value band floor near $2.16-$2.31 and the bullish storage surprise are contrarian-bullish. No side has a clear edge.",
+    "invalidation": "n/a",
+    "trigger": "Wait for seasonality data to return, or for 8-16D weather demand to recover above the 5y minimum, or for a weekly close above about $3.00 with the COT still extreme short (LONG bias). A break below the band floor of about $2.30 on weak weather would give a SHORT setup."
   },
   "shortTerm": {
     "stance": "WAIT",
@@ -29,21 +29,21 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "Daily and 4h technicals are bearish but deeply oversold (1d RSI 28.3, below lower Bollinger), while 1-7D weather demand is -33.5% vs 5y. Price is FAIR at $2.689 versus $2.81 fair, and the front contract sits $0.56 above Mar, so rolling pressure adds downside risk. A long fights the weather and a short chases an oversold, crowded trade.",
-    "invalidation": "n/a while waiting.",
-    "trigger": "Tactical LONG near $2.45-$2.55 only if RSI(1d) stays under 30 and the forecast warms; tactical SHORT on a failed bounce at $2.80-$2.85 (fair value) with 1h/4h trend still bearish. Aim for at least 1:2 risk:reward either way."
+    "rationale": "Bearish daily and 4h trends and record-low weather demand oppose an oversold bounce setup (daily RSI 28, below the lower Bollinger band, crowded short). Front sits near fair, and the roll-down to Mar at $2.13 punishes longs. The risk is two-sided and the edge is unclear.",
+    "invalidation": "n/a",
+    "trigger": "LONG bounce: daily close back inside the Bollinger band with 1h/4h MACD and price holding above $2.65, targeting about $2.80-$2.95. SHORT: a 1h close below about $2.60 while the 8-16D weather forecast stays below the 5y minimum, targeting about $2.30."
   },
   "keyDrivers": [
-    "Weather demand lowest in 5y (-33.5% 1-7D, -38.4% 8-16D, below 5y min)",
-    "Storage +266 Bcf vs 5y, though the latest draw beat the forecast by 41 Bcf",
-    "Managed-money net short at the 2nd percentile, a squeeze risk",
-    "Price is FAIR in the $2.31-$4.71 band, with fair value sliding to $2.45 by +21D",
-    "Daily RSI 28 and a close below the lower Bollinger band; steep front-to-next backwardation (-$0.56)"
+    "Seasonality data missing, so conviction is reduced",
+    "Weather demand 36-45% below the 5y average, lowest in 5y",
+    "Storage +266 Bcf vs 5y, but the last print was a bullish -41 Bcf surprise",
+    "Managed money net short at the 2nd percentile of 5y: squeeze risk",
+    "Daily RSI 28 and below the lower Bollinger band, against a steep backwardated curve (Mar $2.13)"
   ],
   "risks": [
-    "Short squeeze from extreme managed-money shorts if a cold forecast change arrives",
-    "Further weather-driven liquidation and front-contract expiry pressure toward $2.13-$2.30",
-    "Seasonality inputs missing, so the analysis leans on incomplete data"
+    "Short-covering rally from an extreme COT short and an oversold market",
+    "Forecast shifts to colder weather, or a larger-than-expected storage draw",
+    "Front-month expiry and roll volatility, with a -$0.56 spread to Mar"
   ],
   "disclaimer": "Informational only, not financial advice. Auto-generated hourly."
 }
