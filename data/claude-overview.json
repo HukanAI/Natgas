@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02T04:35:00Z",
-  "sourceSnapshotAt": "2027-01-02T04:30:04.960Z",
+  "generatedAt": "2027-01-02T12:00:00Z",
+  "sourceSnapshotAt": "2027-01-02T11:54:23.401Z",
   "frontPrice": 2.688999891281128,
   "nextPrice": 2.131999969482422,
-  "marketState": "bearish-leaning but stretched: record-low weather demand and a storage surplus vs an extreme managed-money short",
-  "summary": "Seasonality data (vs median, base rates) is empty in this snapshot, so the top-priority input is missing and conviction is capped. Weather is strongly bearish: 1-7D demand is -36% and 8-16D is -32% vs the 5y average, at the bottom of the range, and the trend is the lowest in 5y. Storage is +266 Bcf vs the 5y average, although the last report was a bullish -41 Bcf surprise. Front price $2.69 sits just below fair ($2.81) and well above the band floor ($2.31), so it is not cheap on fair value. Managed money is at the 2nd percentile of net positioning and the daily RSI is 28.3 with price below the lower Bollinger band, so squeeze risk offsets the bearish fundamentals. The Feb/Mar spread of -$0.56 shows heavy front-month premium that should roll off.",
+  "marketState": "neutral-to-bearish: record-weak weather demand and a storage surplus are offset by an oversold chart and a very crowded managed-money short",
+  "summary": "Seasonality data (vs median, base rates, reliability) is empty in this snapshot, so the top-priority input is missing and conviction is lowered. Weather is clearly bearish: 1-7D demand is -33.5% vs the 5y average, 8-16D is -38.4% and below the 5y minimum, and current demand is the lowest in 5y. Storage is 266 Bcf above the 5y average despite a bullish -41 Bcf surprise on the latest report. Front price of $2.689 is FAIR against a $2.31-$4.71 band (fair $2.81), and fair value drifts down to $2.45 by +21D. Counterweights are managed money at the 2nd percentile of net positioning (-227k), a daily RSI of 28 with a close below the lower Bollinger band, and steep backwardation (Mar at $2.13) that signals an expiring-contract premium. That mix argues for patience rather than a directional bet.",
   "longTerm": {
     "stance": "WAIT",
     "conviction": "low",
@@ -15,9 +15,9 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "Seasonality is missing, and the remaining evidence conflicts. Weather and the storage surplus are bearish. The 2nd-percentile COT short and the fair-value band floor near $2.31 argue against chasing shorts. Price is near fair value, so there is no valuation edge.",
-    "invalidation": "n/a",
-    "trigger": "Go LONG on a dip toward $2.30-2.40 (band floor) with the 8-16D demand outlook turning colder than -15% vs 5y. Go SHORT on a failed bounce at $2.95-3.05 if storage draws keep missing bullish and COT shorts are not squeezed. Reassess once seasonality data is available."
+    "rationale": "Seasonality data is missing, and weather and storage (+266 Bcf vs 5y) point down while the extreme COT short (2nd percentile) and the fair-value band floor near $2.31 limit the downside. The evidence conflicts, and the fair-value midpoint slips to $2.45 by +21D, so there is no clean edge.",
+    "invalidation": "n/a while waiting.",
+    "trigger": "Go LONG on a dip into $2.30-$2.45 (band floor) with the 8-16D weather outlook turning toward normal and storage surplus shrinking, or once seasonality data returns and confirms. Go SHORT only on a daily close below $2.30 with weather still bearish."
   },
   "shortTerm": {
     "stance": "WAIT",
@@ -29,21 +29,21 @@
     "tp2": "n/a",
     "riskReward": "n/a",
     "sizing": "n/a",
-    "rationale": "Bearish weather and a daily downtrend (EMA50<200) meet an oversold daily RSI of 28 and price below the lower Bollinger band. Fair value is neutral (-$0.12 spread). Shorting at the lows has poor reward relative to squeeze risk, and a long fights the weather.",
-    "invalidation": "n/a",
-    "trigger": "SHORT on a bounce rejected at $2.85-2.95 (fair value / EMA resistance) with a stop above $3.10. LONG only after a daily close back above the lower Bollinger band with RSI above 35 and a forecast warm-up in the 1-7D demand."
+    "rationale": "Daily and 4h technicals are bearish but deeply oversold (1d RSI 28.3, below lower Bollinger), while 1-7D weather demand is -33.5% vs 5y. Price is FAIR at $2.689 versus $2.81 fair, and the front contract sits $0.56 above Mar, so rolling pressure adds downside risk. A long fights the weather and a short chases an oversold, crowded trade.",
+    "invalidation": "n/a while waiting.",
+    "trigger": "Tactical LONG near $2.45-$2.55 only if RSI(1d) stays under 30 and the forecast warms; tactical SHORT on a failed bounce at $2.80-$2.85 (fair value) with 1h/4h trend still bearish. Aim for at least 1:2 risk:reward either way."
   },
   "keyDrivers": [
-    "Weather demand -36% (1-7D) and -32% (8-16D) vs 5y, lowest in 5y",
-    "Storage +266 Bcf vs 5y, but last report was a -41 Bcf bullish surprise",
-    "Managed-money net -226.8k, 2nd percentile of 5y, so squeeze risk",
-    "Front $2.69 vs fair $2.81, band $2.31-4.71, so fairly valued",
-    "Daily RSI 28 and below the lower Bollinger band, with the 50 EMA under the 200"
+    "Weather demand lowest in 5y (-33.5% 1-7D, -38.4% 8-16D, below 5y min)",
+    "Storage +266 Bcf vs 5y, though the latest draw beat the forecast by 41 Bcf",
+    "Managed-money net short at the 2nd percentile, a squeeze risk",
+    "Price is FAIR in the $2.31-$4.71 band, with fair value sliding to $2.45 by +21D",
+    "Daily RSI 28 and a close below the lower Bollinger band; steep front-to-next backwardation (-$0.56)"
   ],
   "risks": [
-    "Seasonality and price-vs-median data are missing, so the view is less complete",
-    "Short squeeze from record-extreme fund shorts on any cold forecast shift",
-    "Front-month expiry and roll: the Feb/Mar spread of -$0.56 can distort prices"
+    "Short squeeze from extreme managed-money shorts if a cold forecast change arrives",
+    "Further weather-driven liquidation and front-contract expiry pressure toward $2.13-$2.30",
+    "Seasonality inputs missing, so the analysis leans on incomplete data"
   ],
   "disclaimer": "Informational only, not financial advice. Auto-generated hourly."
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:30:04.960Z",
+  "generatedAt": "2027-01-02T11:54:23.401Z",
   "price": {
     "front": 2.688999891281128,
     "next": 2.131999969482422,
@@ -21,22 +21,22 @@
   },
   "weather": {
     "demand_1_7D": {
-      "pctVs5y": -36.4,
-      "rangePos": 0.04,
+      "pctVs5y": -33.5,
+      "rangePos": 0.08,
       "aboveMax": false,
       "belowMin": false
     },
     "demand_8_16D": {
-      "pctVs5y": -32,
-      "rangePos": 0,
+      "pctVs5y": -38.4,
+      "rangePos": -0.08,
       "aboveMax": false,
-      "belowMin": false
+      "belowMin": true
     },
     "trend": {
-      "nowDemand": "173.5",
-      "change24h": "+12.0",
+      "nowDemand": "168.6",
+      "change24h": "+6.4",
       "range7d": "153.1 – 205.1",
-      "vs5yNormal": "-78.7 · lowest in 5y"
+      "vs5yNormal": "-86.5 · lowest in 5y"
     }
   },
   "fairValue": {
@@ -67,26 +67,26 @@
       }
     },
     "plus14D": {
-      "fair": "$2.654",
-      "band": "$2.154 – $4.554",
+      "fair": "$2.667",
+      "band": "$2.167 – $4.567",
       "front": {
-        "spread": "Spread +$0.035",
+        "spread": "Spread +$0.022",
         "status": "FAIR"
       },
       "next": {
-        "spread": "Spread −$0.522",
+        "spread": "Spread −$0.535",
         "status": "UNDERVALUED"
       }
     },
     "plus21D": {
-      "fair": "$2.473",
-      "band": "$1.973 – $4.373",
+      "fair": "$2.447",
+      "band": "$1.947 – $4.347",
       "front": {
-        "spread": "Spread +$0.216",
+        "spread": "Spread +$0.242",
         "status": "FAIR"
       },
       "next": {
-        "spread": "Spread −$0.341",
+        "spread": "Spread −$0.315",
         "status": "SLIGHTLY UNDER"
       }
     }
@@ -281,11 +281,13 @@
           "200": 30
         }
       },
-      "publicreporting.cftc.gov": {
-        "ok": 1,
-        "err": 0,
+      "r.jina.ai": {
+        "ok": 22,
+        "err": 3,
         "statuses": {
-          "200": 1
+          "200": 22,
+          "403": 1,
+          "429": 2
         }
       },
       "api.open-meteo.com": {
@@ -302,20 +304,25 @@
           "200": 5
         }
       },
-      "r.jina.ai": {
-        "ok": 23,
+      "publicreporting.cftc.gov": {
+        "ok": 1,
         "err": 0,
         "statuses": {
-          "200": 23
+          "200": 1
         }
       },
       "proxy.cors.sh": {
         "ok": 0,
-        "err": 1,
+        "err": 2,
         "statuses": {}
       }
     },
     "failedRequests": [
+      {
+        "host": "proxy.cors.sh",
+        "url": "https://proxy.cors.sh/https://oilprice.com/rss/main",
+        "error": "net::ERR_NAME_NOT_RESOLVED"
+      },
       {
         "host": "proxy.cors.sh",
         "url": "https://proxy.cors.sh/https://www.bing.com/news/search?q=natural+gas+price+OR+henry+hub&format=RSS",
@@ -323,7 +330,11 @@
       }
     ],
     "console": [
-      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      "[error] Failed to load resource: the server responded with a status of 403 ()",
+      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+      "[error] Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+      "[error] Failed to load resource: the server responded with a status of 429 ()",
+      "[error] Failed to load resource: the server responded with a status of 429 ()"
     ]
   }
 }
